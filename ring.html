@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gucci Rings</title>
+    <link rel="stylesheet" href="ring.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+
+<body>
+    <div class="need">
+        <p>For Educational Purposes Only.</p>
+    </div>
+    <nav class="navigation">
+        <div class="logo">
+            <img src="website's images/tintin2.png" alt="Gucci Logo">
+        </div>
+        <ul>
+            <li><a href="index.html"><i class="fas fa-home"></i></a></li>
+            <li><a href="About.html"><i class="fas fa-cloud"></i></a></li>
+            <li class="dropdown-parent">
+                <input type="checkbox" id="product-toggle">
+                <label for="product-toggle" class="product-icon">
+                    <i class="fas fa-cart-arrow-down"></i>
+                </label>
+                <ul class="dropdown">
+                    <li><a href="bag.html">Bags</a></li>
+                    <li><a href="fragrance.html">Fragrances</a></li>
+                    <li><a href="accesories.html">Accessories</a></li>
+                    <li><a href="sandals.html">Sandals</a></li>
+                </ul>
+            </li>
+            <li><a href="Contact.html"><i class="fas fa-phone"></i></a></li>
+            <li><a href="service.html"><i class="fas fa-bell"></i></a></li>
+        </ul>
+    </nav>
+
+    <section class="hero-image">
+        <img src="products/r.png" alt="">
+    </section>
+
+    <input type="radio" name="filter" id="all" checked>
+    <input type="radio" name="filter" id="crystal">
+    <input type="radio" name="filter" id="gold">
+    <input type="radio" name="filter" id="palladium">
+    <input type="radio" name="filter" id="resin">
+    <input type="radio" name="filter" id="silver">
+
+    <section class="filter">
+        <ul>
+            <li><label for="all">All</label></li>
+            <li><label for="crystal">Crystal</label></li>
+            <li><label for="gold">Gold Toned Metal</label></li>
+            <li><label for="palladium">Palladium Toned Metal</label></li>
+            <li><label for="resin">Resin</label></li>
+            <li><label for="silver">Silver Toned Metal</label></li>
+        </ul>
+    </section>
+
+    <section class="best-sellers">
+        <div class="product-wrapper">
+            <h2>RINGS</h2>
+            <div class="products">
+
+                <!-- GOLD ONLY -->
+                <div class="product-card gold">
+                    <img src="products/ring6.png" alt="GG Marmont Cut-Out Band Ring">
+                    <h3>GG Marmont Cut-Out Band Ring</h3>
+                    <p class="price">₱28,320.32</p>
+                    <a href="#popup-marmont-cutout" class="view-btn">View Details</a>
+                </div>
+
+                <!-- CRYSTAL + GOLD (from Gold Toned list) -->
+                <div class="product-card crystal gold">
+                    <img src="products/ring7.png" alt="GG Marmont Crystal Ring">
+                    <h3>GG Marmont Crystal Ring</h3>
+                    <p class="price">₱53,377</p>
+                    <a href="#popup-marmont-crystal" class="view-btn">View Details</a>
+                </div>
+
+                <div class="product-card crystal gold">
+                    <img src="products/ring8.png" alt="Gucci Blondie Wide Crystal Ring">
+                    <h3>Gucci Blondie Wide Crystal Ring</h3>
+                    <p class="price">₱29,539.65</p>
+                    <a href="#popup-blondie-wide-crystal" class="view-btn">View Details</a>
+                </div>
+
+                <!-- PALLADIUM + CRYSTAL -->
+                <div class="product-card palladium crystal">
+                    <img src="products/ring9.png" alt="Dionysus Crystal Ring">
+                    <h3>Dionysus Crystal Ring</h3>
+                    <p class="price">₱59,081.26</p>
+                    <a href="#popup-dionysus-crystal" class="view-btn">View Details</a>
+                </div>
+
+                <div class="product-card palladium crystal">
+                    <img src="products/ring10.png" alt="Gucci Staffa Crystal Ring">
+                    <h3>Gucci Staffa Crystal Ring</h3>
+                    <p class="price">₱61,894.16</p>
+                    <a href="#popup-staffa-crystal-ring" class="view-btn">View Details</a>
+                </div>
+
+                <!-- PALLADIUM + GOLD -->
+                <div class="product-card palladium gold">
+                    <img src="products/ring11.png" alt="GG Motif Signet Ring">
+                    <h3>GG Motif Signet Ring</h3>
+                    <p class="price">₱27,111.15</p>
+                    <a href="#popup-gg-signet" class="view-btn">View Details</a>
+                </div>
+
+                <!-- PALLADIUM ONLY -->
+                <div class="product-card palladium gold resin silver">
+                    <img src="products/ring12.png" alt="Gucci Crest Signet Ring">
+                    <h3>Gucci Crest Signet Ring</h3>
+                    <p class="price">₱31,342.73</p>
+                    <a href="#popup-crest-signet-palladium" class="view-btn">View Details</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Gold Only Popup -->
+    <div id="popup-marmont-cutout" class="popup-modal">
+        <div class="popup-content">
+            <a href="#" class="popup-close">&times;</a>
+            <div class="popup-image">
+                <img src="products/ring6.png" alt="GG Marmont Cut-Out Band Ring">
+            </div>
+            <div class="popup-info">
+                <h2>GG Marmont Cut-Out Band Ring</h2>
+                <p class="popup-price">₱28,320.32</p>
+                <p class="popup-description">
+                    Modern band ring featuring the GG Marmont logo in a sophisticated cut-out design.
+                    Polished gold toned metal creates a timeless look.
+                </p>
+                <div class="popup-details">
+                    <p><strong>Material:</strong> Gold Toned Metal</p>
+                    <p><strong>Collection:</strong> GG Marmont</p>
+                    <p><strong>Design:</strong> Cut-Out Band</p>
+                    <p><strong>Made in:</strong> Italy</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Crystal + Gold (Rings) Popups -->
+    <div id="popup-marmont-crystal" class="popup-modal">
+        <div class="popup-content">
+            <a href="#" class="popup-close">&times;</a>
+            <div class="popup-image">
+                <img src="products/ring7.png" alt="GG Marmont Crystal Ring">
+            </div>
+            <div class="popup-info">
+                <h2>GG Marmont Crystal Ring</h2>
+                <p class="popup-price">₱28,320.32</p>
+                <p class="popup-description">
+                    Elegant ring featuring the iconic GG Marmont logo adorned with sparkling crystals.
+                    Set in luxurious gold toned metal for refined glamour.
+                </p>
+                <div class="popup-details">
+                    <p><strong>Material:</strong> Crystal, Gold Toned Metal</p>
+                    <p><strong>Collection:</strong> GG Marmont</p>
+                    <p><strong>Design:</strong> Interlocking GG with Crystals</p>
+                    <p><strong>Made in:</strong> Italy</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="popup-blondie-wide-crystal" class="popup-modal">
+        <div class="popup-content">
+            <a href="#" class="popup-close">&times;</a>
+            <div class="popup-image">
+                <img src="products/ring8.png" alt="Gucci Blondie Wide Crystal Ring">
+            </div>
+            <div class="popup-info">
+                <h2>Gucci Blondie Wide Crystal Ring</h2>
+                <p class="popup-price">₱53,377</p>
+                <p class="popup-description">
+                    Bold wide band ring from the Blondie collection, encrusted with crystals set in
+                    warm gold toned metal. A statement piece that commands attention.
+                </p>
+                <div class="popup-details">
+                    <p><strong>Material:</strong> Crystal, Gold Toned Metal</p>
+                    <p><strong>Collection:</strong> Blondie</p>
+                    <p><strong>Style:</strong> Wide Band</p>
+                    <p><strong>Made in:</strong> Italy</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Palladium + Crystal Popups -->
+    <div id="popup-dionysus-crystal" class="popup-modal">
+        <div class="popup-content">
+            <a href="#" class="popup-close">&times;</a>
+            <div class="popup-image">
+                <img src="products/ring9.png" alt="Dionysus Crystal Ring">
+            </div>
+            <div class="popup-info">
+                <h2>Dionysus Crystal Ring</h2>
+                <p class="popup-price">₱59,081.26</p>
+                <p class="popup-description">
+                    Dramatic ring featuring the Dionysus tiger head motif adorned with crystals.
+                    Crafted in sleek palladium toned metal for modern sophistication.
+                </p>
+                <div class="popup-details">
+                    <p><strong>Material:</strong> Crystal, Palladium Toned Metal</p>
+                    <p><strong>Collection:</strong> Dionysus</p>
+                    <p><strong>Design:</strong> Tiger Head with Crystals</p>
+                    <p><strong>Made in:</strong> Italy</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="popup-staffa-crystal-ring" class="popup-modal">
+        <div class="popup-content">
+            <a href="#" class="popup-close">&times;</a>
+            <div class="popup-image">
+                <img src="products/ring10.png" alt="Gucci Staffa Crystal Ring">
+            </div>
+            <div class="popup-info">
+                <h2>Gucci Staffa Crystal Ring</h2>
+                <p class="popup-price">₱61,894.16</p>
+                <p class="popup-description">
+                    Refined ring featuring the Staffa design with delicate crystals.
+                    Palladium toned metal provides a contemporary, cool-toned finish.
+                </p>
+                <div class="popup-details">
+                    <p><strong>Material:</strong> Crystal, Palladium Toned Metal</p>
+                    <p><strong>Design:</strong> Staffa with Crystals</p>
+                    <p><strong>Style:</strong> Signet Ring</p>
+                    <p><strong>Made in:</strong> Italy</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Palladium + Gold Popup -->
+    <div id="popup-gg-signet" class="popup-modal">
+        <div class="popup-content">
+            <a href="#" class="popup-close">&times;</a>
+            <div class="popup-image">
+                <img src="products/ring11.png" alt="GG Motif Signet Ring">
+            </div>
+            <div class="popup-info">
+                <h2>GG Motif Signet Ring</h2>
+                <p class="popup-price">₱27,111.15</p>
+                <p class="popup-description">
+                    Classic signet ring featuring the iconic GG motif. The combination of palladium
+                    and gold toned metals creates a unique two-tone effect.
+                </p>
+                <div class="popup-details">
+                    <p><strong>Material:</strong> Palladium Toned Metal, Gold Toned Metal</p>
+                    <p><strong>Design:</strong> GG Motif</p>
+                    <p><strong>Style:</strong> Signet Ring</p>
+                    <p><strong>Made in:</strong> Italy</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Palladium Only Popup -->
+    <div id="popup-crest-signet-palladium" class="popup-modal">
+        <div class="popup-content">
+            <a href="#" class="popup-close">&times;</a>
+            <div class="popup-image">
+                <img src="products/ring12.png" alt="Gucci Crest Signet Ring">
+            </div>
+            <div class="popup-info">
+                <h2>Gucci Crest Signet Ring</h2>
+                <p class="popup-price">₱31,342.73</p>
+                <p class="popup-description">
+                    Distinguished signet ring featuring the historic Gucci crest.
+                    Crafted in polished palladium toned metal for a modern, sophisticated look.
+                </p>
+                <div class="popup-details">
+                    <p><strong>Material:</strong> Palladium Toned Metal, Gold Toned Metal, Resin, Silver Toned Metal</p>
+                    <p><strong>Design:</strong> Gucci Crest</p>
+                    <p><strong>Style:</strong> Signet Ring</p>
+                    <p><strong>Made in:</strong> Italy</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+</body>
+
+</html>

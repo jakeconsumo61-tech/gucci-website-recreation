@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gucci Bracelets</title>
+    <link rel="stylesheet" href="bracelet.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+
+<body>
+    <div class="need">
+        <p>For Educational Purposes Only.</p>
+    </div>
+    <nav class="navigation">
+        <div class="logo">
+            <img src="website's images/tintin2.png" alt="Gucci Logo">
+        </div>
+        <ul>
+            <li><a href="index.html"><i class="fas fa-home"></i></a></li>
+            <li><a href="About.html"><i class="fas fa-cloud"></i></a></li>
+            <li class="dropdown-parent">
+                <input type="checkbox" id="product-toggle">
+                <label for="product-toggle" class="product-icon">
+                    <i class="fas fa-cart-arrow-down"></i>
+                </label>
+                <ul class="dropdown">
+                    <li><a href="bag.html">Bags</a></li>
+                    <li><a href="fragrance.html">Fragrances</a></li>
+                    <li><a href="accesories.html">Accessories</a></li>
+                    <li><a href="sandals.html">Sandals</a></li>
+                </ul>
+            </li>
+            <li><a href="#"><i class="fas fa-phone"></i></a></li>
+            <li><a href="#"><i class="fas fa-bell"></i></a></li>
+        </ul>
+    </nav>
+
+    <section class="hero-image">
+        <img src="products/b.png" alt="">
+    </section>
+
+    <input type="radio" name="filter" id="all" checked>
+    <input type="radio" name="filter" id="crystal">
+    <input type="radio" name="filter" id="enamel">
+    <input type="radio" name="filter" id="gold">
+    <input type="radio" name="filter" id="palladium">
+    <input type="radio" name="filter" id="pearls">
+    <input type="radio" name="filter" id="silver">
+
+    <section class="filter">
+        <ul>
+            <li><label for="all">All</label></li>
+            <li><label for="crystal">Crystal</label></li>
+            <li><label for="enamel">Enamel</label></li>
+            <li><label for="gold">Gold Toned Metal</label></li>
+            <li><label for="palladium">Palladium Toned Metal</label></li>
+            <li><label for="pearls">Pearls</label></li>
+            <li><label for="silver">Silver Toned Metal</label></li>
+        </ul>
+    </section>
+
+    <section class="best-sellers">
+        <div class="product-wrapper">
+            <h2>BRACELETS</h2>
+            <div class="products">
+
+                <!-- CRYSTAL + GOLD TONED -->
+                <div class="product-card crystal gold">
+                    <img src="products/bracelet1.png" alt="Gucci Blondie Crystal Bangle Bracelet">
+                    <h3>Gucci Blondie Crystal Bangle Bracelet</h3>
+                    <p class="price">₱80,824</p>
+                    <a href="#popup-blondie-crystal-1" class="view-btn">View Details</a>
+                </div>
+
+                <div class="product-card crystal gold">
+                    <img src="products/bracelet2.png" alt="Gucci Interlocking Crystal Cuff Bracelet">
+                    <h3>Gucci Interlocking Crystal Cuff Bracelet</h3>
+                    <p class="price">₱71,844</p>
+                    <a href="#popup-interlocking-crystal-cuff" class="view-btn">View Details</a>
+                </div>
+
+                <div class="product-card crystal gold">
+                    <img src="products/bracelet3.png" alt="Gucci Blondie Crystal Bangle Bracelet">
+                    <h3>Gucci Blondie Crystal Bangle Bracelet</h3>
+                    <p class="price">₱80,824</p>
+                    <a href="#popup-blondie-crystal-2" class="view-btn">View Details</a>
+                </div>
+
+                <!-- CRYSTAL + SILVER + PALLADIUM -->
+                <div class="product-card crystal silver palladium">
+                    <img src="products/bracelet4.png" alt="Dionysus Bangle Bracelet">
+                    <h3>Dionysus Bangle Bracelet</h3>
+                    <p class="price">₱65,857</p>
+                    <a href="#popup-dionysus" class="view-btn">View Details</a>
+                </div>
+
+                <div class="product-card crystal silver palladium">
+                    <img src="products/bracelet5.png" alt="Gucci Staffa Crystal Bracelet">
+                    <h3>Gucci Staffa Crystal Bracelet</h3>
+                    <p class="price">₱58,673</p>
+                    <a href="#popup-staffa-crystal" class="view-btn">View Details</a>
+                </div>
+
+                <!-- ENAMEL + SILVER -->
+                <div class="product-card enamel silver">
+                    <img src="products/bracelet6.png" alt="Gucci Interlocking Chain Bracelet with Buckle">
+                    <h3>Gucci Interlocking Chain Bracelet with Buckle</h3>
+                    <p class="price">₱50,890</p>
+                    <a href="#popup-interlocking-chain-buckle" class="view-btn">View Details</a>
+                </div>
+
+                <div class="product-card enamel silver">
+                    <img src="products/bracelet7.png" alt="Gucci Interlocking Chain Bracelet">
+                    <h3>Gucci Interlocking Chain Bracelet</h3>
+                    <p class="price">₱49,093</p>
+                    <a href="#popup-interlocking-chain" class="view-btn">View Details</a>
+                </div>
+
+                <!-- ENAMEL + GOLD TONED -->
+                <div class="product-card enamel gold">
+                    <img src="products/bracelet8.png" alt="Bracelet with Enamel Gucci">
+                    <h3>Bracelet with Enamel Gucci</h3>
+                    <p class="price">₱46,699</p>
+                    <a href="#popup-enamel-gucci" class="view-btn">View Details</a>
+                </div>
+
+                <div class="product-card enamel gold">
+                    <img src="products/bracelet9.png" alt="Bracelet with Enamel Round Interlocking G">
+                    <h3>Bracelet with Enamel Round Interlocking G</h3>
+                    <p class="price">₱47,297</p>
+                    <a href="#popup-enamel-round-g" class="view-btn">View Details</a>
+                </div>
+
+                <!-- ENAMEL ONLY -->
+                <div class="product-card enamel">
+                    <img src="products/bracelet10.png" alt="Gucci Interlocking Cuff Bracelet">
+                    <h3>Gucci Interlocking Cuff Bracelet</h3>
+                    <p class="price">₱55,080</p>
+                    <a href="#popup-interlocking-cuff" class="view-btn">View Details</a>
+                </div>
+
+                <!-- GOLD TONED + PEARLS -->
+                <div class="product-card gold pearls">
+                    <img src="products/bracelet11.png" alt="Gucci Interlocking Pearl Bracelet">
+                    <h3>Gucci Interlocking Pearl Bracelet</h3>
+                    <p class="price">₱86,812</p>
+                    <a href="#popup-interlocking-pearl" class="view-btn">View Details</a>
+                </div>
+
+                <!-- GOLD TONED ONLY -->
+                <div class="product-card gold">
+                    <img src="products/bracelet12.png" alt="Gucci Marina Chain Bracelet">
+                    <h3>Gucci Marina Chain Bracelet</h3>
+                    <p class="price">₱65,857</p>
+                    <a href="#popup-marina-chain" class="view-btn">View Details</a>
+                </div>
+
+                <div class="product-card gold">
+                    <img src="products/bracelet13.png" alt="Gucci Bamboo Cuff Bracelet">
+                    <h3>Gucci Bamboo Cuff Bracelet</h3>
+                    <p class="price">₱76,634</p>
+                    <a href="#popup-bamboo-cuff" class="view-btn">View Details</a>
+                </div>
+
+                <!-- PEARLS ONLY -->
+                <div class="product-card pearls">
+                    <img src="products/bracelet14.png" alt="Bracelet with Stirrup">
+                    <h3>Bracelet with Stirrup</h3>
+                    <p class="price">₱62,864</p>
+                    <a href="#popup-stirrup" class="view-btn">View Details</a>
+                </div>
+
+                <div class="product-card pearls">
+                    <img src="products/bracelet15.png" alt="Bracelet with Mobile Pearl">
+                    <h3>Bracelet with Mobile Pearl</h3>
+                    <p class="price">₱70,647</p>
+                    <a href="#popup-mobile-pearl" class="view-btn">View Details</a>
+                </div>
+
+                <!-- SILVER TONED ONLY -->
+                <div class="product-card silver">
+                    <img src="products/bracelet16.png" alt="Gucci Interlocking Bracelet">
+                    <h3>Gucci Interlocking Bracelet</h3>
+                    <p class="price">₱44,903</p>
+                    <a href="#popup-interlocking-silver" class="view-btn">View Details</a>
+                </div>
+
+                <div class="product-card silver">
+                    <img src="products/bracelet17.png" alt="Bracelet with GG Detail">
+                    <h3>Bracelet with GG Detail</h3>
+                    <p class="price">₱43,106</p>
+                    <a href="#popup-gg-detail" class="view-btn">View Details</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <div id="popup-blondie-crystal-1" class="popup-modal">
+        <div class="popup-content">
+            <a href="#" class="popup-close">&times;</a>
+            <div class="popup-image">
+                <img src="products/bracelet1.png" alt="Gucci Blondie Crystal Bangle Bracelet">
+            </div>
+            <div class="popup-info">
+                <h2>Gucci Blondie Crystal Bangle Bracelet</h2>
+                <p class="popup-price">₱80,824</p>
+                <p class="popup-description">
+                    Elegant bangle bracelet featuring sparkling crystals set in gold toned metal.
+                    The Blondie collection showcases refined luxury with modern sophistication.
+                </p>
+                <div class="popup-details">
+                    <p><strong>Material:</strong> Crystal, Gold Toned Metal</p>
+                    <p><strong>Collection:</strong> Blondie</p>
+                    <p><strong>Closure:</strong> Hinged Bangle</p>
+                    <p><strong>Made in:</strong> Italy</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="popup-interlocking-crystal-cuff" class="popup-modal">
+        <div class="popup-content">
+            <a href="#" class="popup-close">&times;</a>
+            <div class="popup-image">
+                <img src="products/bracelet2.png" alt="Gucci Interlocking Crystal Cuff Bracelet">
+            </div>
+            <div class="popup-info">
+                <h2>Gucci Interlocking Crystal Cuff Bracelet</h2>
+                <p class="popup-price">₱71,844</p>
+                <p class="popup-description">
+                    Stunning cuff bracelet adorned with crystals arranged in the iconic interlocking G pattern.
+                    A statement piece for any occasion.
+                </p>
+                <div class="popup-details">
+                    <p><strong>Material:</strong> Crystal, Gold Toned Metal</p>
+                    <p><strong>Design:</strong> Interlocking G</p>
+                    <p><strong>Style:</strong> Cuff</p>
+                    <p><strong>Made in:</strong> Italy</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="popup-blondie-crystal-2" class="popup-modal">
+        <div class="popup-content">
+            <a href="#" class="popup-close">&times;</a>
+            <div class="popup-image">
+                <img src="products/bracelet3.png" alt="Gucci Blondie Crystal Bangle Bracelet">
+            </div>
+            <div class="popup-info">
+                <h2>Gucci Blondie Crystal Bangle Bracelet</h2>
+                <p class="popup-price">₱80,824</p>
+                <p class="popup-description">
+                    Sophisticated bangle bracelet from the Blondie collection, featuring brilliant crystals
+                    in a timeless gold toned setting.
+                </p>
+                <div class="popup-details">
+                    <p><strong>Material:</strong> Crystal, Gold Toned Metal</p>
+                    <p><strong>Collection:</strong> Blondie</p>
+                    <p><strong>Closure:</strong> Hinged Bangle</p>
+                    <p><strong>Made in:</strong> Italy</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="popup-dionysus" class="popup-modal">
+        <div class="popup-content">
+            <a href="#" class="popup-close">&times;</a>
+            <div class="popup-image">
+                <img src="products/bracelet4.png" alt="Dionysus Bangle Bracelet">
+            </div>
+            <div class="popup-info">
+                <h2>Dionysus Bangle Bracelet</h2>
+                <p class="popup-price">₱65,857</p>
+                <p class="popup-description">
+                    Inspired by the Greek god Dionysus, this bangle features crystals set in palladium toned metal
+                    with silver accents. A mythical and elegant design.
+                </p>
+                <div class="popup-details">
+                    <p><strong>Material:</strong> Crystal, Palladium Toned Metal, Silver Toned Metal</p>
+                    <p><strong>Collection:</strong> Dionysus</p>
+                    <p><strong>Design:</strong> Tiger Head Motif</p>
+                    <p><strong>Made in:</strong> Italy</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="popup-staffa-crystal" class="popup-modal">
+        <div class="popup-content">
+            <a href="#" class="popup-close">&times;</a>
+            <div class="popup-image">
+                <img src="products/bracelet5.png" alt="Gucci Staffa Crystal Bracelet">
+            </div>
+            <div class="popup-info">
+                <h2>Gucci Staffa Crystal Bracelet</h2>
+                <p class="popup-price">₱58,673</p>
+                <p class="popup-description">
+                    Delicate bracelet featuring the Staffa design with shimmering crystals.
+                    Crafted in palladium and silver toned metal for a modern look.
+                </p>
+                <div class="popup-details">
+                    <p><strong>Material:</strong> Crystal, Palladium Toned Metal, Silver Toned Metal</p>
+                    <p><strong>Design:</strong> Staffa</p>
+                    <p><strong>Style:</strong> Chain Bracelet</p>
+                    <p><strong>Made in:</strong> Italy</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="popup-interlocking-chain-buckle" class="popup-modal">
+        <div class="popup-content">
+            <a href="#" class="popup-close">&times;</a>
+            <div class="popup-image">
+                <img src="products/bracelet6.png" alt="Gucci Interlocking Chain Bracelet with Buckle">
+            </div>
+            <div class="popup-info">
+                <h2>Gucci Interlocking Chain Bracelet with Buckle</h2>
+                <p class="popup-price">₱50,890</p>
+                <p class="popup-description">
+                    Classic chain bracelet featuring colorful enamel details and a secure buckle closure.
+                    Silver toned metal adds contemporary elegance.
+                </p>
+                <div class="popup-details">
+                    <p><strong>Material:</strong> Enamel, Silver Toned Metal</p>
+                    <p><strong>Design:</strong> Interlocking G with Buckle</p>
+                    <p><strong>Closure:</strong> Buckle</p>
+                    <p><strong>Made in:</strong> Italy</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="popup-interlocking-chain" class="popup-modal">
+        <div class="popup-content">
+            <a href="#" class="popup-close">&times;</a>
+            <div class="popup-image">
+                <img src="products/bracelet7.png" alt="Gucci Interlocking Chain Bracelet">
+            </div>
+            <div class="popup-info">
+                <h2>Gucci Interlocking Chain Bracelet</h2>
+                <p class="popup-price">₱49,093</p>
+                <p class="popup-description">
+                    Timeless chain bracelet with enamel accents in the iconic interlocking G pattern.
+                    Silver toned finish for versatile styling.
+                </p>
+                <div class="popup-details">
+                    <p><strong>Material:</strong> Enamel, Silver Toned Metal</p>
+                    <p><strong>Design:</strong> Interlocking G</p>
+                    <p><strong>Style:</strong> Chain</p>
+                    <p><strong>Made in:</strong> Italy</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Enamel + Gold Popups -->
+    <div id="popup-enamel-gucci" class="popup-modal">
+        <div class="popup-content">
+            <a href="#" class="popup-close">&times;</a>
+            <div class="popup-image">
+                <img src="products/bracelet8.png" alt="Bracelet with Enamel Gucci">
+            </div>
+            <div class="popup-info">
+                <h2>Bracelet with Enamel Gucci</h2>
+                <p class="popup-price">₱46,699</p>
+                <p class="popup-description">
+                    Chic bracelet featuring the Gucci logo in vibrant enamel set against gold toned metal.
+                    A playful yet sophisticated accessory.
+                </p>
+                <div class="popup-details">
+                    <p><strong>Material:</strong> Enamel, Gold Toned Metal</p>
+                    <p><strong>Design:</strong> Gucci Logo</p>
+                    <p><strong>Style:</strong> Chain</p>
+                    <p><strong>Made in:</strong> Italy</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="popup-enamel-round-g" class="popup-modal">
+        <div class="popup-content">
+            <a href="#" class="popup-close">&times;</a>
+            <div class="popup-image">
+                <img src="products/bracelet9.png" alt="Bracelet with Enamel Round Interlocking G">
+            </div>
+            <div class="popup-info">
+                <h2>Bracelet with Enamel Round Interlocking G</h2>
+                <p class="popup-price">₱47,297</p>
+                <p class="popup-description">
+                    Elegant bracelet showcasing the round interlocking G motif in colorful enamel.
+                    Gold toned metal enhances its luxurious appeal.
+                </p>
+                <div class="popup-details">
+                    <p><strong>Material:</strong> Enamel, Gold Toned Metal</p>
+                    <p><strong>Design:</strong> Round Interlocking G</p>
+                    <p><strong>Style:</strong> Chain</p>
+                    <p><strong>Made in:</strong> Italy</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Enamel Only Popup -->
+    <div id="popup-interlocking-cuff" class="popup-modal">
+        <div class="popup-content">
+            <a href="#" class="popup-close">&times;</a>
+            <div class="popup-image">
+                <img src="products/bracelet10.png" alt="Gucci Interlocking Cuff Bracelet">
+            </div>
+            <div class="popup-info">
+                <h2>Gucci Interlocking Cuff Bracelet</h2>
+                <p class="popup-price">₱55,080</p>
+                <p class="popup-description">
+                    Bold cuff bracelet featuring the interlocking G design in rich enamel.
+                    A statement piece that embodies Gucci heritage.
+                </p>
+                <div class="popup-details">
+                    <p><strong>Material:</strong> Enamel</p>
+                    <p><strong>Design:</strong> Interlocking G</p>
+                    <p><strong>Style:</strong> Cuff</p>
+                    <p><strong>Made in:</strong> Italy</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="popup-interlocking-pearl" class="popup-modal">
+        <div class="popup-content">
+            <a href="#" class="popup-close">&times;</a>
+            <div class="popup-image">
+                <img src="products/bracelet11.png" alt="Gucci Interlocking Pearl Bracelet">
+            </div>
+            <div class="popup-info">
+                <h2>Gucci Interlocking Pearl Bracelet</h2>
+                <p class="popup-price">₱86,812</p>
+                <p class="popup-description">
+                    Luxurious bracelet combining lustrous pearls with the iconic interlocking G motif.
+                    Gold toned metal adds warmth and elegance.
+                </p>
+                <div class="popup-details">
+                    <p><strong>Material:</strong> Pearls, Gold Toned Metal</p>
+                    <p><strong>Design:</strong> Interlocking G with Pearls</p>
+                    <p><strong>Style:</strong> Chain</p>
+                    <p><strong>Made in:</strong> Italy</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gold Only Popups -->
+    <div id="popup-marina-chain" class="popup-modal">
+        <div class="popup-content">
+            <a href="#" class="popup-close">&times;</a>
+            <div class="popup-image">
+                <img src="products/bracelet12.png" alt="Gucci Marina Chain Bracelet">
+            </div>
+            <div class="popup-info">
+                <h2>Gucci Marina Chain Bracelet</h2>
+                <p class="popup-price">₱65,857</p>
+                <p class="popup-description">
+                    Nautical-inspired Marina chain bracelet in polished gold toned metal.
+                    A timeless piece with maritime elegance.
+                </p>
+                <div class="popup-details">
+                    <p><strong>Material:</strong> Gold Toned Metal</p>
+                    <p><strong>Collection:</strong> Marina</p>
+                    <p><strong>Style:</strong> Chain</p>
+                    <p><strong>Made in:</strong> Italy</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="popup-bamboo-cuff" class="popup-modal">
+        <div class="popup-content">
+            <a href="#" class="popup-close">&times;</a>
+            <div class="popup-image">
+                <img src="products/bracelet13.png" alt="Gucci Bamboo Cuff Bracelet">
+            </div>
+            <div class="popup-info">
+                <h2>Gucci Bamboo Cuff Bracelet</h2>
+                <p class="popup-price">₱76,634</p>
+                <p class="popup-description">
+                    Iconic bamboo-inspired cuff bracelet in gold toned metal.
+                    A tribute to Gucci's legendary bamboo craftsmanship.
+                </p>
+                <div class="popup-details">
+                    <p><strong>Material:</strong> Gold Toned Metal</p>
+                    <p><strong>Design:</strong> Bamboo</p>
+                    <p><strong>Style:</strong> Cuff</p>
+                    <p><strong>Made in:</strong> Italy</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="popup-stirrup" class="popup-modal">
+        <div class="popup-content">
+            <a href="#" class="popup-close">&times;</a>
+            <div class="popup-image">
+                <img src="products/bracelet14.png" alt="Bracelet with Stirrup">
+            </div>
+            <div class="popup-info">
+                <h2>Bracelet with Stirrup</h2>
+                <p class="popup-price">₱62,864</p>
+                <p class="popup-description">
+                    Equestrian-inspired bracelet featuring the stirrup design adorned with pearls.
+                    A sophisticated nod to Gucci's heritage.
+                </p>
+                <div class="popup-details">
+                    <p><strong>Material:</strong> Pearls</p>
+                    <p><strong>Design:</strong> Stirrup</p>
+                    <p><strong>Style:</strong> Chain</p>
+                    <p><strong>Made in:</strong> Italy</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="popup-mobile-pearl" class="popup-modal">
+        <div class="popup-content">
+            <a href="#" class="popup-close">&times;</a>
+            <div class="popup-image">
+                <img src="products/bracelet15.png" alt="Bracelet with Mobile Pearl">
+            </div>
+            <div class="popup-info">
+                <h2>Bracelet with Mobile Pearl</h2>
+                <p class="popup-price">₱70,647</p>
+                <p class="popup-description">
+                    Delicate bracelet featuring moving pearls that create subtle motion.
+                    An elegant and dynamic piece.
+                </p>
+                <div class="popup-details">
+                    <p><strong>Material:</strong> Pearls</p>
+                    <p><strong>Design:</strong> Mobile Pearl</p>
+                    <p><strong>Style:</strong> Chain</p>
+                    <p><strong>Made in:</strong> Italy</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="popup-interlocking-silver" class="popup-modal">
+        <div class="popup-content">
+            <a href="#" class="popup-close">&times;</a>
+            <div class="popup-image">
+                <img src="products/bracelet16.png" alt="Gucci Interlocking Bracelet">
+            </div>
+            <div class="popup-info">
+                <h2>Gucci Interlocking Bracelet</h2>
+                <p class="popup-price">₱44,903</p>
+                <p class="popup-description">
+                    Classic bracelet featuring the interlocking G design in polished silver toned metal.
+                    A versatile piece for everyday luxury.
+                </p>
+                <div class="popup-details">
+                    <p><strong>Material:</strong> Silver Toned Metal</p>
+                    <p><strong>Design:</strong> Interlocking G</p>
+                    <p><strong>Style:</strong> Chain</p>
+                    <p><strong>Made in:</strong> Italy</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="popup-gg-detail" class="popup-modal">
+        <div class="popup-content">
+            <a href="#" class="popup-close">&times;</a>
+            <div class="popup-image">
+                <img src="products/bracelet17.png" alt="Bracelet with GG Detail">
+            </div>
+            <div class="popup-info">
+                <h2>Bracelet with GG Detail</h2>
+                <p class="popup-price">₱43,106</p>
+                <p class="popup-description">
+                    Sleek bracelet featuring the iconic GG logo detail in silver toned metal.
+                    Minimalist design with maximum impact.
+                </p>
+                <div class="popup-details">
+                    <p><strong>Material:</strong> Silver Toned Metal</p>
+                    <p><strong>Design:</strong> GG Logo</p>
+                    <p><strong>Style:</strong> Chain</p>
+                    <p><strong>Made in:</strong> Italy</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
